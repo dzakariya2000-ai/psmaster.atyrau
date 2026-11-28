@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSMASTER ATYRAU — Игровой мир</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #090b10;
+            color: #ffffff;
+            line-height: 1.5;
+            padding-bottom: 40px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        header {
+            text-align: center;
+            padding: 28px 16px;
+            background: radial-gradient(circle at top, #003791 0%, #090b10 80%);
+            border-radius: 22px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(0, 112, 209, 0.35);
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(0, 112, 209, 0.2);
+            color: #4da6ff;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            border: 1px solid #0070d1;
+        }
+        h1 {
+            font-size: 34px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+        h1 span {
+            color: #0070d1;
+        }
+        .subtitle {
+            color: #a0aab5;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .btn-primary {
+            display: block;
+            width: 100%;
+            background: linear-gradient(90deg, #0070d1, #00439c);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 4px 20px rgba(0, 112, 209, 0.45);
+        }
+        .promo-banner {
+            background: linear-gradient(135deg, #131824, #1a2234);
+            border-left: 4px solid #00d26a;
+            padding: 16px;
+            border-radius: 14px;
+            margin-bottom: 24px;
+        }
+        .promo-banner h3 {
+            color: #00d26a;
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+        .promo-banner p {
+            font-size: 13px;
+            color: #d0d7de;
+        }
+        .selector-box {
+            background: #121620;
+            border: 1px solid #1f2636;
+            border-radius: 18px;
+            padding: 18px;
+            margin-bottom: 24px;
+        }
+        .selector-title {
+            font-size: 17px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+        .selector-sub {
+            font-size: 13px;
+            color: #8b949e;
+            margin-bottom: 14px;
+        }
+        .chips {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .chip {
+            background: #1a202c;
+            border: 1px solid #2d3748;
+            color: #e2e8f0;
+            padding: 12px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            user-select: none;
+        }
+        .chip.active {
+            background: rgba(0, 112, 209, 0.25);
+            border-color: #0070d1;
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(0, 112, 209, 0.35);
+        }
+        .btn-whatsapp-smart {
+            display: block;
+            width: 100%;
+            background: #00a859;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 26px;
+        }
+        .card {
+            background: #121620;
+            border: 1px solid #1f2636;
+            padding: 16px;
+            border-radius: 16px;
+        }
+        .card h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #ffffff;
+        }
+        .card p {
+            font-size: 13px;
+            color: #8b949e;
+        }
+        .contacts {
+            background: #121620;
+            border-radius: 18px;
+            padding: 18px;
+            border: 1px solid #1f2636;
+        }
+        .contact-item {
+            margin-bottom: 14px;
+            font-size: 14px;
+        }
+        .contact-item strong {
+            color: #4da6ff;
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+        }
+        .btn-2gis {
+            display: block;
+            width: 100%;
+            text-align: center;
+            padding: 14px;
+            border-radius: 12px;
+            background: #1f2937;
+            border: 1px solid #374151;
+            color: #34d399;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .btn-outline {
+            display: block;
+            width: 100%;
+            text-align: center;
+            padding: 14px;
+            border-radius: 12px;
+            border: 1px solid #0070d1;
+            color: #4da6ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="badge">АТЫРАУ • ДОСТАВКА ПО ВСЕМУ KZ</div>
+        <h1>PS<span>MASTER</span></h1>
+        <p class="subtitle">PlayStation • Xbox • Nintendo<br>Оригинальные консоли, игры и сервис</p>
+        <a href="https://wa.me" target="_blank" class="btn-primary">
+            Быстрая связь в WhatsApp
+        </a>
+    </header>
+
+    <div class="promo-banner">
+        <h3>🔥 Рассрочка 0-0-12 и 0-0-24</h3>
+        <p>Оформляй через Kaspi Red / Kaspi Kredit / Halyk. Скидки при оплате наличными!</p>
+    </div>
+
+    <div class="selector-box">
+        <div class="selector-title">⚡ Быстрый подбор и расчет</div>
+        <div class="selector-sub">Выберите, что вас интересует, и сразу отправьте заявку:</div>
+        
+        <div class="chips">
+            <div class="chip active" data-msg="Здравствуйте! Хочу узнать наличие и цены на покупку консоли (PS5 / Xbox / Nintendo).">🎮 Купить консоль</div>
+            <div class="chip" data-msg="Здравствуйте! Интересует ремонт или чистка консоли / геймпада.">🛠 Ремонт / Чистка</div>
+            <div class="chip" data-msg="Здравствуйте! Хочу обменять свою приставку или диски по Trade-In.">🔄 Trade-In (Обмен)</div>
+            <div class="chip" data-msg="Здравствуйте! Хочу заказать закачку игр или подписку PS Plus.">☁️ Игры и PS Plus</div>
+        </div>
+
+        <a id="smart-wa-btn" href="https://wa.me." target="_blank" class="btn-whatsapp-smart">
+            Узнать цену в WhatsApp →
+        </a>
+    </div>
+
+    <h2 class="section-title">Наши услуги</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🎮 Продажа консолей и дисков</h3>
+            <p>Новые и проверенные PS5, PS4, Xbox Series, Nintendo Switch. Оригинальные геймпады и аксессуары с гарантией.</p>
+        </div>
+        <div class="card">
+            <h3>🔄 Купля • Продажа • Обмен (Trade-In)</h3>
+            <p>Сдай свою старую приставку или диски и забери новую модель с выгодной доплатой.</p>
+        </div>
+        <div class="card">
+            <h3>🛠 Ремонт консолей и геймпадов</h3>
+            <p>Чистка от пыли, замена термопасты, ремонт стиков DualSense и любая сложная диагностика.</p>
+        </div>
+        <div class="card">
+            <h3>☁️ Закачка игр и подписок</h3>
+            <p>Установка топовых игр и оформление PS Plus на ваш аккаунт быстро и без переплат.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Где мы находимся</h2>
+    <div class="contacts">
+        <div class="contact-item">
+            <strong>Адрес магазина</strong>
+            г. Атырау, проспект Азаттык, 33
+        </div>
+        <div class="contact-item">
+            <strong>График работы</strong>
+            Ежедневно с 10:00 до 19:00 (Без выходных)
+        </div>
+        <div class="contact-item">
+            <strong>Телефон</strong>
+            +7 (705) 739-06-00
+        </div>
+        <a href="https://2gis.kz" class="btn-2gis" target="_blank">
+            📍 Построить маршрут в 2ГИС
+        </a>
+        <a href="https://instagram.com" class="btn-outline" target="_blank">
+            Перейти в Instagram (@psmaster.atyrau)
+        </a>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const chips = document.querySelectorAll('.chip');
+    const waBtn = document.getElementById('smart-wa-btn');
+
+    chips.forEach(function(chip) {
+        chip.addEventListener('click', function() {
+            chips.forEach(c => c.classList.remove('active'));
+            this.classList.add('active');
+            const msg = this.getAttribute('data-msg');
+            waBtn.href = 'https://wa.me' + encodeURIComponent(msg);
+        });
+    });
+});
+</script>
+
+</body>
+</html>
